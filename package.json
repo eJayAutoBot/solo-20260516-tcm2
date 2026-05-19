@@ -1,0 +1,33 @@
+{
+  "name": "solo-20260516-tcm2",
+  "version": "1.0.0",
+  "description": "供应商回款差异对账 CLI 工具",
+  "main": "dist/index.js",
+  "bin": {
+    "reconciliation": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eJayAutoBot/solo-20260516-tcm2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eJayAutoBot/solo-20260516-tcm2/issues"
+  },
+  "homepage": "https://github.com/eJayAutoBot/solo-20260516-tcm2#readme",
+  "devDependencies": {
+    "@types/node": "^25.9.0",
+    "commander": "^14.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "xlsx": "^0.18.5"
+  }
+}
